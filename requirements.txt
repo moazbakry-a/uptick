@@ -1,0 +1,30 @@
+# The web app: a small server, and the upload of the CV
+fastapi>=0.120,<1
+uvicorn>=0.35,<1
+python-multipart>=0.0.20,<1
+python-dotenv>=1.1,<2
+pydantic>=2.12,<3
+requests>=2.32,<3
+
+# Google Gemini. The other AI services need only "requests". Version 3 has the Interactions API that Google recommends for new projects.
+google-genai>=3.12,<4
+
+# Reading CVs
+pdfplumber>=0.11,<0.12
+python-docx>=1.2,<2
+
+# Finding duplicate ads
+rapidfuzz>=3.13,<5
+
+# PDF export. The last two join and order Arabic letters, because reportlab does not.
+reportlab>=4.4,<6
+arabic-reshaper>=3.0,<4
+python-bidi>=0.6,<0.7
+
+# Time zones on Windows
+tzdata
+
+# Tests and code style. "httpx2" is for the tests of the web app.
+httpx2>=2,<3
+pytest>=8.4,<10
+ruff>=0.12

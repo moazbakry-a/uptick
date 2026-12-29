@@ -1,0 +1,692 @@
+{
+ "titles": {
+  "is_a_job": true,
+  "meaning": "Tests software before it is released and reports the bugs.",
+  "same_job": [
+   "Software Tester",
+   "QA Tester",
+   "Test Engineer",
+   "Quality Assurance Engineer",
+   "Software Testing Engineer"
+  ],
+  "local_names": [
+   "مهندس اختبار برمجيات"
+  ],
+  "related_jobs": [
+   "Technical Support Engineer",
+   "Business Analyst"
+  ],
+  "ad_phrases": [
+   "test cases",
+   "software testing",
+   "regression testing",
+   "bug tracking",
+   "manual testing",
+   "API testing"
+  ]
+ },
+ "cv_skills": {
+  "document": "cv",
+  "language": "English",
+  "skills": [
+   {
+    "name": "Manual testing",
+    "type": "tool_or_skill",
+    "quote": "Testing: manual testing, test cases, regression testing, bug reports",
+    "level_words": "",
+    "years": null,
+    "proof": "Do manual testing of new features before every release."
+   },
+   {
+    "name": "Test cases",
+    "type": "tool_or_skill",
+    "quote": "Testing: manual testing, test cases, regression testing, bug reports",
+    "level_words": "",
+    "years": null,
+    "proof": "Write and run test cases for the web shop and the Android app."
+   },
+   {
+    "name": "Regression testing",
+    "type": "tool_or_skill",
+    "quote": "Testing: manual testing, test cases, regression testing, bug reports",
+    "level_words": "",
+    "years": null,
+    "proof": "Run regression testing every two weeks with the whole team."
+   },
+   {
+    "name": "Bug reports",
+    "type": "tool_or_skill",
+    "quote": "Testing: manual testing, test cases, regression testing, bug reports",
+    "level_words": "",
+    "years": null,
+    "proof": "Report bugs in Jira and check the fixes with the developers."
+   },
+   {
+    "name": "Jira",
+    "type": "tool_or_skill",
+    "quote": "Tools: Jira, MS Excel",
+    "level_words": "",
+    "years": null,
+    "proof": "Report bugs in Jira and check the fixes with the developers."
+   },
+   {
+    "name": "MS Excel",
+    "type": "tool_or_skill",
+    "quote": "Tools: Jira, MS Excel",
+    "level_words": "",
+    "years": null,
+    "proof": ""
+   },
+   {
+    "name": "Agile",
+    "type": "tool_or_skill",
+    "quote": "Methods: Agile",
+    "level_words": "",
+    "years": null,
+    "proof": ""
+   },
+   {
+    "name": "SQL",
+    "type": "tool_or_skill",
+    "quote": "Basic SQL",
+    "level_words": "Basic",
+    "years": null,
+    "proof": ""
+   },
+   {
+    "name": "ISTQB Foundation Level",
+    "type": "certificate",
+    "quote": "ISTQB Foundation Level, May 2025",
+    "level_words": "",
+    "years": null,
+    "proof": ""
+   },
+   {
+    "name": "Arabic",
+    "type": "spoken_language",
+    "quote": "Arabic (native), English (B2)",
+    "level_words": "native",
+    "years": null,
+    "proof": ""
+   },
+   {
+    "name": "English",
+    "type": "spoken_language",
+    "quote": "Arabic (native), English (B2)",
+    "level_words": "B2",
+    "years": null,
+    "proof": ""
+   },
+   {
+    "name": "Bachelor of Commerce",
+    "type": "education",
+    "quote": "Bachelor of Commerce, Example University, Sep 2020 - Jun 2024",
+    "level_words": "",
+    "years": null,
+    "proof": ""
+   }
+  ],
+  "jobs": [
+   {
+    "name": "Junior QA Tester",
+    "dates": "Jan 2026 - Nov 2026",
+    "is_target_job": true
+   },
+   {
+    "name": "Customer Support Agent",
+    "dates": "06/2024 - 12/2025",
+    "is_target_job": false
+   }
+  ],
+  "degrees": [
+   {
+    "name": "Bachelor of Commerce",
+    "dates": "Sep 2020 - Jun 2024"
+   }
+  ]
+ },
+ "skill_names": [
+  {
+   "skill": "Test cases",
+   "names": [
+    "Test cases",
+    "Writing test cases"
+   ]
+  },
+  {
+   "skill": "Manual testing",
+   "names": [
+    "Manual testing",
+    "Manual software testing"
+   ]
+  },
+  {
+   "skill": "Bug tracking",
+   "names": [
+    "Bug tracking",
+    "Defect tracking",
+    "Bug reports"
+   ]
+  },
+  {
+   "skill": "API testing",
+   "names": [
+    "API testing",
+    "REST API testing"
+   ]
+  },
+  {
+   "skill": "Regression testing",
+   "names": [
+    "Regression testing",
+    "Regression tests"
+   ]
+  },
+  {
+   "skill": "Selenium",
+   "names": [
+    "Selenium",
+    "Selenium WebDriver"
+   ]
+  },
+  {
+   "skill": "Excel",
+   "names": [
+    "Excel",
+    "MS Excel"
+   ]
+  },
+  {
+   "skill": "ISTQB Foundation Level",
+   "names": [
+    "ISTQB Foundation Level",
+    "ISTQB certificate"
+   ]
+  },
+  {
+   "skill": "Bachelor's degree in Computer Science",
+   "names": [
+    "Bachelor's degree in Computer Science",
+    "BSc in Computer Science"
+   ]
+  }
+ ],
+ "agent": {
+  "steps": [
+   [
+    "search_jsearch",
+    {
+     "title": "QA Engineer",
+     "pages": 5,
+     "reason": "Most employers in this market use this title."
+    }
+   ],
+   [
+    "read_ads",
+    {
+     "reason": "Now I can see how many of these ads really match."
+    }
+   ],
+   [
+    "search_theirstack",
+    {
+     "titles": [
+      "QA Engineer",
+      "Software Tester",
+      "QA Tester",
+      "Test Engineer",
+      "Quality Assurance Engineer",
+      "Software Testing Engineer"
+     ],
+     "window": "0-90",
+     "reason": "The second source has other ads, and one search covers all names."
+    }
+   ],
+   [
+    "search_jsearch",
+    {
+     "title": "Software Tester",
+     "pages": 3,
+     "reason": "Smaller companies often use this name for the same job."
+    }
+   ],
+   [
+    "read_ads",
+    {
+     "reason": "I need the new number of matching ads."
+    }
+   ],
+   [
+    "search_theirstack",
+    {
+     "titles": [
+      "QA Engineer",
+      "Software Tester",
+      "QA Tester",
+      "Test Engineer",
+      "Quality Assurance Engineer",
+      "Software Testing Engineer"
+     ],
+     "window": "91-180",
+     "reason": "Fewer than 50 ads match, so older ads are allowed."
+    }
+   ],
+   [
+    "search_jsearch",
+    {
+     "title": "Test Engineer",
+     "pages": 3,
+     "reason": "This name can find ads that the first two searches missed."
+    }
+   ],
+   [
+    "read_ads",
+    {
+     "reason": "I need the new number of matching ads."
+    }
+   ],
+   [
+    "search_jsearch",
+    {
+     "title": "Technical Support Engineer",
+     "pages": 1,
+     "reason": "A related job is the last option."
+    }
+   ],
+   [
+    "read_ads",
+    {
+     "reason": "I check if the related job brought good ads."
+    }
+   ]
+  ],
+  "get_counts": {
+   "reason": "The search is finished. Now I study which skills stand together."
+  },
+  "finish": {
+   "reason": "These patterns are not visible in a simple list of skills."
+  }
+ },
+ "insights": [
+  {
+   "text": "Employers who ask for Selenium often ask for Java too, so test automation here means real programming.",
+   "action": "Learn the basics of Java together with Selenium.",
+   "skills": [
+    "Selenium",
+    "Java"
+   ]
+  },
+  {
+   "text": "Postman stands in the same ads as API testing, so it is the usual tool for it.",
+   "action": "Practise API testing with Postman and name the tool in your CV.",
+   "skills": [
+    "API testing",
+    "Postman"
+   ]
+  },
+  {
+   "text": "Git is asked together with Selenium, because automated tests are shared as code.",
+   "action": "Save your first automated tests in Git.",
+   "skills": [
+    "Git",
+    "Selenium"
+   ]
+  },
+  {
+   "text": "Half of all employers want Jira and SQL.",
+   "action": "Learn both.",
+   "skills": [
+    "Jira",
+    "SQL"
+   ]
+  }
+ ],
+ "roadmap": {
+  "SQL": {
+   "topics": [
+    "Joins between two and more tables",
+    "Counting and grouping rows with GROUP BY",
+    "Filtering groups with HAVING",
+    "Subqueries",
+    "Finding duplicate and missing rows",
+    "Creating and removing test data safely"
+   ],
+   "skip_for_now": [
+    "Stored procedures",
+    "Making queries faster",
+    "Database administration"
+   ],
+   "depends_on": []
+  },
+  "Selenium": {
+   "topics": [
+    "How WebDriver controls a browser",
+    "Finding elements with id, CSS and XPath",
+    "Clicking, typing and reading text",
+    "Waiting for slow pages",
+    "Checks with a test framework",
+    "Page Object Model",
+    "Running tests in several browsers"
+   ],
+   "skip_for_now": [
+    "Selenium Grid",
+    "Your own framework from zero",
+    "Comparing screenshots"
+   ],
+   "depends_on": [
+    "Java"
+   ]
+  },
+  "Java": {
+   "topics": [
+    "Variables, conditions and loops",
+    "Methods and classes",
+    "Lists and maps",
+    "Exceptions",
+    "Packages and Maven",
+    "Simple tests with JUnit"
+   ],
+   "skip_for_now": [
+    "Spring",
+    "Threads",
+    "Desktop apps"
+   ],
+   "depends_on": []
+  },
+  "API testing": {
+   "topics": [
+    "HTTP methods and status codes",
+    "Reading API documentation",
+    "Headers and JSON bodies",
+    "Good and bad input",
+    "Login with tokens",
+    "Comparing a response with the database"
+   ],
+   "skip_for_now": [
+    "GraphQL",
+    "Contract testing",
+    "SOAP services"
+   ],
+   "depends_on": []
+  },
+  "Postman": {
+   "topics": [
+    "Requests with headers and a body",
+    "Collections",
+    "Environments and variables",
+    "Automatic checks of a response",
+    "Running a collection with a data file",
+    "Sharing collections with the team"
+   ],
+   "skip_for_now": [
+    "Mock servers",
+    "Monitors",
+    "Newman in a pipeline"
+   ],
+   "depends_on": [
+    "API testing"
+   ]
+  },
+  "Git": {
+   "topics": [
+    "Clone, commit and push",
+    "Branches",
+    "Pull requests and reviews",
+    "Solving simple conflicts",
+    "Undoing a change",
+    "Files that Git must ignore"
+   ],
+   "skip_for_now": [
+    "Rebase",
+    "Submodules",
+    "Hooks"
+   ],
+   "depends_on": []
+  },
+  "Performance testing": {
+   "topics": [
+    "Load, stress and spike tests",
+    "Response time and throughput",
+    "A first test plan in JMeter",
+    "Virtual users",
+    "Reading the results",
+    "Writing a short result report"
+   ],
+   "skip_for_now": [
+    "Tuning servers",
+    "Tests from several machines",
+    "Your own plugins"
+   ],
+   "depends_on": [
+    "API testing"
+   ]
+  },
+  "Mobile testing": {
+   "topics": [
+    "Differences between Android and iOS",
+    "Emulators and real devices",
+    "Installing and updating a test version",
+    "Calls, weak network and empty battery",
+    "Screen sizes and rotation",
+    "Reading device logs"
+   ],
+   "skip_for_now": [
+    "Appium",
+    "Device farms",
+    "Security tests"
+   ],
+   "depends_on": []
+  },
+  "Python": {
+   "topics": [
+    "Variables, conditions and loops",
+    "Functions and modules",
+    "Lists and dictionaries",
+    "Reading and writing files",
+    "Errors and exceptions",
+    "Tests with pytest"
+   ],
+   "skip_for_now": [
+    "Web frameworks",
+    "Data science packages",
+    "Async code"
+   ],
+   "depends_on": []
+  },
+  "Playwright": {
+   "topics": [
+    "Browser, context and page",
+    "Finding elements by role and text",
+    "Automatic waiting",
+    "Checks of text and state",
+    "Saving a login",
+    "Traces and screenshots of failed tests"
+   ],
+   "skip_for_now": [
+    "Component tests",
+    "Testing APIs",
+    "Running tests on many machines"
+   ],
+   "depends_on": [
+    "Java"
+   ]
+  },
+  "Cypress": {
+   "topics": [
+    "How Cypress runs in the browser",
+    "Finding elements",
+    "Commands and automatic waiting",
+    "Checks with should",
+    "Prepared answers with intercept",
+    "Running tests in the terminal"
+   ],
+   "skip_for_now": [
+    "Component tests",
+    "Your own plugins",
+    "Cypress Cloud"
+   ],
+   "depends_on": [
+    "JavaScript"
+   ]
+  },
+  "JavaScript": {
+   "topics": [
+    "Variables, conditions and loops",
+    "Functions",
+    "Arrays and objects",
+    "Selecting elements of a page",
+    "Promises and async/await",
+    "npm and packages"
+   ],
+   "skip_for_now": [
+    "React and other frameworks",
+    "TypeScript",
+    "Server code with Node.js"
+   ],
+   "depends_on": []
+  },
+  "CI/CD": {
+   "topics": [
+    "What happens in a pipeline",
+    "Build, test and deploy steps",
+    "A first workflow in GitHub Actions",
+    "Starting tests automatically",
+    "Reading the log of a failed run",
+    "Secrets and variables"
+   ],
+   "skip_for_now": [
+    "Kubernetes",
+    "Your own runners",
+    "Release strategies"
+   ],
+   "depends_on": [
+    "Git"
+   ]
+  },
+  "Docker": {
+   "topics": [
+    "Images and containers",
+    "Starting a ready image",
+    "Ports and volumes",
+    "A simple Dockerfile",
+    "A test environment with Docker Compose"
+   ],
+   "skip_for_now": [
+    "Kubernetes",
+    "Docker Swarm",
+    "Making images smaller"
+   ],
+   "depends_on": []
+  },
+  "Linux": {
+   "topics": [
+    "Files and folders in the terminal",
+    "Permissions",
+    "Reading and searching logs",
+    "Processes",
+    "Connecting with SSH",
+    "Short shell scripts"
+   ],
+   "skip_for_now": [
+    "Server administration",
+    "Network configuration",
+    "Building the kernel"
+   ],
+   "depends_on": []
+  },
+  "Test strategy": {
+   "topics": [
+    "Risks of a product",
+    "Test levels and test types",
+    "What to automate and what not",
+    "Start and end criteria",
+    "Planning people and time",
+    "Reporting quality to managers"
+   ],
+   "skip_for_now": [
+    "Certification exams",
+    "Process audits",
+    "Buying tools"
+   ],
+   "depends_on": []
+  },
+  "Mentoring": {
+   "topics": [
+    "Listening and asking good questions",
+    "Setting small goals together",
+    "Useful feedback after a review",
+    "Pair testing",
+    "A plan for the first weeks"
+   ],
+   "skip_for_now": [
+    "Hiring",
+    "Formal coaching methods"
+   ],
+   "depends_on": []
+  },
+  "German": {
+   "topics": [
+    "Greetings and small talk",
+    "Daily work and the calendar",
+    "Short emails",
+    "Words for software and bugs",
+    "Simple questions in a meeting",
+    "Present and past tense"
+   ],
+   "skip_for_now": [
+    "Literature",
+    "Dialects",
+    "Business contracts"
+   ],
+   "depends_on": []
+  },
+  "TestRail": {
+   "topics": [
+    "Test cases and sections",
+    "Test runs and plans",
+    "Saving results",
+    "Links to bugs in Jira",
+    "Simple reports"
+   ],
+   "skip_for_now": [
+    "Automation through the API",
+    "Your own report templates"
+   ],
+   "depends_on": []
+  },
+  "HTML": {
+   "topics": [
+    "Structure of a page",
+    "Common elements and attributes",
+    "Forms and input fields",
+    "Developer tools of the browser",
+    "CSS selectors for testers"
+   ],
+   "skip_for_now": [
+    "Page design",
+    "Animations",
+    "Search engine rules"
+   ],
+   "depends_on": []
+  },
+  "Appium": {
+   "topics": [
+    "How Appium controls a phone",
+    "Starting an emulator",
+    "Finding elements in an app",
+    "Taps, swipes and typing",
+    "Waiting for elements",
+    "Tests for Android and iOS"
+   ],
+   "skip_for_now": [
+    "Device farms",
+    "Image recognition",
+    "Games"
+   ],
+   "depends_on": [
+    "Java",
+    "Mobile testing"
+   ]
+  }
+ }
+}

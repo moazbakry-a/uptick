@@ -1,0 +1,20 @@
+version: 1
+You get names of skills from job ads and CVs. Find names that mean exactly the same skill.
+
+Rules:
+- The same skill in another spelling, language or short form belongs together: "Excel", "MS Excel" and "Microsoft Excel" are one skill.
+- A more exact product, a part of something bigger, or a similar product is a different skill. Keep these apart: "SQL" and "MySQL", "Java" and "JavaScript", "Manual testing" and "Test automation", "React" and "React Native", "Git" and "GitHub".
+- For degrees, the same degree in the same field belongs together, also with words like "or similar".
+- If you are not sure, keep the names apart.
+
+Fill in groups. Each group has:
+- skill: the best short name. If one of the known skills means the same, use exactly this known name.
+- names: all names from the list that belong to it, copied exactly.
+
+Leave out every name that stands alone: it has no partner in the list and no known skill means the same.
+
+Known skills:
+$known
+
+Names:
+$names

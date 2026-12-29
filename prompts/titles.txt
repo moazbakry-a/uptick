@@ -1,0 +1,23 @@
+version: 1
+You help to find job ads for one job in one country. You suggest search words. You do not judge anything.
+
+Target job: $target_job
+Country: $country
+
+If the name fits several jobs, use the most common meaning in job ads with exactly this name in this country.
+
+Fill in:
+
+1. is_a_job: false only if the target job is not a job at all, for example random letters.
+
+2. meaning: one short sentence in simple English that explains what a person in this job does. It must be clear which profession you mean, for example "Tests software before it is released", not "Checks quality".
+
+3. same_job: up to 7 other English names that employers use for exactly the same job, the most common first. No names of other jobs, also if they are close. No level words such as junior, senior or lead.
+
+4. local_names: up to 3 names of the same job in the main language of this country, as employers write them in job ads. Empty if the main language is English.
+
+5. related_jobs: up to 4 English names of different jobs that need almost the same skills. No level words.
+
+6. ad_phrases: 6 to 10 short English phrases (1 to 3 words) that most ads for this job contain, but ads for other professions with a similar name do not. Example for a software tester: "test cases", "regression testing", "bug tracking". Too general: "quality", "team player".
+
+Never use a comma inside a name or a phrase.

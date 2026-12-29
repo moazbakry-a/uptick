@@ -1,0 +1,361 @@
+{
+ "Nile Cart is an online shop": {
+  "match": "target",
+  "match_quote": "You write test cases and run them before every release.",
+  "parts": [
+   {
+    "name": "all",
+    "level_words": [
+     "junior"
+    ],
+    "level_quote": "We are looking for a junior software tester",
+    "min_years": 0,
+    "years_quote": "You need 0-2 years of experience in software testing."
+   }
+  ],
+  "junior_signs": [],
+  "senior_signs": [],
+  "requirements": [
+   {
+    "name": "Manual testing",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "You know manual testing, regression testing and basic SQL.",
+    "part": "all"
+   },
+   {
+    "name": "Regression testing",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "You know manual testing, regression testing and basic SQL.",
+    "part": "all"
+   },
+   {
+    "name": "SQL",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "basic",
+    "quote": "You know manual testing, regression testing and basic SQL.",
+    "part": "all"
+   },
+   {
+    "name": "Jira",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "You report bugs in Jira",
+    "part": "all"
+   },
+   {
+    "name": "English",
+    "type": "spoken_language",
+    "required": true,
+    "level_words": "Good",
+    "quote": "Good English is required.",
+    "part": "all"
+   }
+  ]
+ },
+ "You need 1-3 years of experience, Postman and SQL.": {
+  "match": "target",
+  "match_quote": "You test REST APIs and write test cases.",
+  "parts": [
+   {
+    "name": "all",
+    "level_words": [],
+    "level_quote": "",
+    "min_years": 3,
+    "years_quote": "You need 1-3 years of experience"
+   }
+  ],
+  "junior_signs": [],
+  "senior_signs": [],
+  "requirements": [
+   {
+    "name": "Postman",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "You need 1-3 years of experience, Postman and SQL.",
+    "part": "all"
+   },
+   {
+    "name": "SQL",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "You need 1-3 years of experience, Postman and SQL.",
+    "part": "all"
+   },
+   {
+    "name": "API testing",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "You test REST APIs",
+    "part": "all"
+   }
+  ]
+ },
+ "You need 6 years of experience, Selenium and Java.": {
+  "match": "target",
+  "match_quote": "You lead the testers and plan the tests.",
+  "parts": [
+   {
+    "name": "all",
+    "level_words": [
+     "senior"
+    ],
+    "level_quote": "Senior QA Engineer",
+    "min_years": 6,
+    "years_quote": "You need 6 years of experience"
+   }
+  ],
+  "junior_signs": [],
+  "senior_signs": [
+   "You lead the testers and plan the tests."
+  ],
+  "requirements": [
+   {
+    "name": "Selenium",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "You need 6 years of experience, Selenium and Java.",
+    "part": "all"
+   },
+   {
+    "name": "Java",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "You need 6 years of experience, Selenium and Java.",
+    "part": "all"
+   }
+  ]
+ },
+ "You check the quality of ceramic tiles": {
+  "match": "other",
+  "match_quote": "You check the quality of ceramic tiles in our factory",
+  "parts": [
+   {
+    "name": "all",
+    "level_words": [],
+    "level_quote": "",
+    "min_years": null,
+    "years_quote": ""
+   }
+  ],
+  "junior_signs": [],
+  "senior_signs": [],
+  "requirements": [
+   {
+    "name": "Quality reports",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "write daily quality reports",
+    "part": "all"
+   }
+  ]
+ },
+ "for our bank project in Alexandria": {
+  "match": "target",
+  "match_quote": "manual testing for our bank project",
+  "parts": [
+   {
+    "name": "all",
+    "level_words": [],
+    "level_quote": "",
+    "min_years": 1,
+    "years_quote": "1 year of experience"
+   }
+  ],
+  "junior_signs": [],
+  "senior_signs": [],
+  "requirements": [
+   {
+    "name": "Manual testing",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "1 year of experience in manual testing",
+    "part": "all"
+   }
+  ]
+ },
+ "Pyramid Apps needs a quality assurance engineer": {
+  "match": "target",
+  "match_quote": "experience in testing mobile apps",
+  "parts": [
+   {
+    "name": "all",
+    "level_words": [],
+    "level_quote": "",
+    "min_years": 2,
+    "years_quote": "2+ years of experience"
+   }
+  ],
+  "junior_signs": [],
+  "senior_signs": [],
+  "requirements": [
+   {
+    "name": "Mobile testing",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "testing mobile apps",
+    "part": "all"
+   },
+   {
+    "name": "API testing",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "API testing and Jira",
+    "part": "all"
+   },
+   {
+    "name": "Jira",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "API testing and Jira",
+    "part": "all"
+   },
+   {
+    "name": "Selenium",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "Experience with Selenium is required",
+    "part": "all"
+   }
+  ]
+ },
+ "Sun Bank is looking for a software test engineer": {
+  "match": "target",
+  "match_quote": "software test engineer",
+  "parts": [
+   {
+    "name": "all",
+    "level_words": [],
+    "level_quote": "",
+    "min_years": 2,
+    "years_quote": "2-4 years of experience"
+   }
+  ],
+  "junior_signs": [],
+  "senior_signs": [],
+  "requirements": [
+   {
+    "name": "Test automation",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "test automation with Selenium and Python",
+    "part": "all"
+   },
+   {
+    "name": "Selenium",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "test automation with Selenium and Python",
+    "part": "all"
+   },
+   {
+    "name": "Python",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "test automation with Selenium and Python",
+    "part": "all"
+   }
+  ]
+ },
+ "Green Valley Tech is hiring": {
+  "match": "target",
+  "match_quote": "experience with manual testing",
+  "parts": [
+   {
+    "name": "all",
+    "level_words": [],
+    "level_quote": "",
+    "min_years": 2,
+    "years_quote": "at least 2 years of experience"
+   }
+  ],
+  "junior_signs": [],
+  "senior_signs": [],
+  "requirements": [
+   {
+    "name": "Manual testing",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "at least 2 years of experience with manual testing, Jira and SQL",
+    "part": "all"
+   },
+   {
+    "name": "JIRA",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "at least 2 years of experience with manual testing, Jira and SQL",
+    "part": "all"
+   },
+   {
+    "name": "SQL",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "at least 2 years of experience with manual testing, Jira and SQL",
+    "part": "all"
+   },
+   {
+    "name": "Cypress",
+    "type": "tool_or_skill",
+    "required": false,
+    "level_words": "",
+    "quote": "Automation with Cypress is a plus.",
+    "part": "all"
+   }
+  ]
+ },
+ "Blue Falcon Games makes mobile games": {
+  "match": "target",
+  "match_quote": "experience in game testing",
+  "parts": [
+   {
+    "name": "all",
+    "level_words": [],
+    "level_quote": "",
+    "min_years": 3,
+    "years_quote": "3-5 years of experience"
+   }
+  ],
+  "junior_signs": [],
+  "senior_signs": [],
+  "requirements": [
+   {
+    "name": "Game testing",
+    "type": "tool_or_skill",
+    "required": true,
+    "level_words": "",
+    "quote": "3-5 years of experience in game testing",
+    "part": "all"
+   },
+   {
+    "name": "English",
+    "type": "spoken_language",
+    "required": true,
+    "level_words": "strong",
+    "quote": "strong English",
+    "part": "all"
+   }
+  ]
+ }
+}

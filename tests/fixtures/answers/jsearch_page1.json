@@ -1,0 +1,138 @@
+{
+ "status": "OK",
+ "data": {
+  "jobs": [
+   {
+    "job_id": "js-1",
+    "job_title": "Junior Software Tester",
+    "employer_name": "Nile Cart",
+    "job_publisher": "Best Jobs",
+    "job_posted_at": null,
+    "job_posted_at_datetime_utc": "2026-12-02T08:00:00.000Z",
+    "job_city": "Cairo",
+    "job_country": "EG",
+    "job_description": "Nile Cart is an online shop with two million customers in Egypt. We are looking for a junior software tester for our web shop and our mobile apps. You write test cases and run them before every release. You report bugs in Jira and check the fixes with the developers. You need 0-2 years of experience in software testing. You know manual testing, regression testing and basic SQL. Good English is required.",
+    "job_apply_link": "https://jobs.example.com/js-1",
+    "job_google_link": null
+   },
+   {
+    "job_id": "js-2",
+    "job_title": "Junior Software Tester",
+    "employer_name": "NILE CART LLC",
+    "job_publisher": "Work Finder",
+    "job_posted_at": null,
+    "job_posted_at_datetime_utc": "2026-12-20T08:00:00.000Z",
+    "job_city": "Cairo",
+    "job_country": "EG",
+    "job_description": "Short text. Nile Cart is an online shop with two million customers in Egypt. We are looking for a juni",
+    "job_apply_link": "https://jobs.example.com/js-2",
+    "job_google_link": null
+   },
+   {
+    "job_id": "js-3",
+    "job_title": "Software Tester (Junior)",
+    "employer_name": "Confidential",
+    "job_publisher": "Best Jobs",
+    "job_posted_at": null,
+    "job_posted_at_datetime_utc": "2026-11-15T08:00:00.000Z",
+    "job_city": "Cairo",
+    "job_country": "EG",
+    "job_description": "Our client is hiring.\nNile Cart is an online shop with two million customers in Egypt. We are looking for a junior software tester for our web shop and our mobile apps. You write test cases and run them before every release. You report bugs in Jira and check the fixes with the developers. You need 0-2 years of experience in software testing. You know manual testing, regression testing and basic SQL. Good English is required.",
+    "job_apply_link": "https://jobs.example.com/js-3",
+    "job_google_link": null
+   },
+   {
+    "job_id": "js-4",
+    "job_title": "Tester for online shop",
+    "employer_name": "Talent Bridge",
+    "job_publisher": "Best Jobs",
+    "job_posted_at": null,
+    "job_posted_at_datetime_utc": "2026-10-30T08:00:00.000Z",
+    "job_city": "Cairo",
+    "job_country": "EG",
+    "job_description": "Nile Cart is an online shop with two million customers in Egypt. We are looking for a junior software tester for our web shop and our mobile apps. You write test cases and run them before every release. You report bugs in Jira and check the fixes with the developers. You need 0-2 years of experience in software testing. You know manual testing, regression testing and basic SQL. Good English is required. Send your CV to Talent Bridge today.",
+    "job_apply_link": "https://jobs.example.com/js-4",
+    "job_google_link": null
+   },
+   {
+    "job_id": "js-5",
+    "job_title": "QA Engineer",
+    "employer_name": "Delta Soft",
+    "job_publisher": "Best Jobs",
+    "job_posted_at": "30+ days ago",
+    "job_posted_at_datetime_utc": null,
+    "job_city": "Cairo",
+    "job_country": "EG",
+    "job_description": "Delta Soft builds booking software for hotels in the Middle East. Our teams work with Agile methods and release a new version every month. We offer health insurance, training and two days of home office every week. You need 1-3 years of experience, Postman and SQL. You test REST APIs and write test cases.",
+    "job_apply_link": "https://jobs.example.com/js-5",
+    "job_google_link": null
+   },
+   {
+    "job_id": "js-6",
+    "job_title": "Senior QA Engineer",
+    "employer_name": "Delta Soft",
+    "job_publisher": "Best Jobs",
+    "job_posted_at": null,
+    "job_posted_at_datetime_utc": "2026-12-15T08:00:00.000Z",
+    "job_city": "Cairo",
+    "job_country": "EG",
+    "job_description": "Delta Soft builds booking software for hotels in the Middle East. Our teams work with Agile methods and release a new version every month. We offer health insurance, training and two days of home office every week. You need 6 years of experience, Selenium and Java. You lead the testers and plan the tests.",
+    "job_apply_link": "https://jobs.example.com/js-6",
+    "job_google_link": null
+   },
+   {
+    "job_id": "js-7",
+    "job_title": "QA Engineer - Ceramics",
+    "employer_name": "Lotus Tiles",
+    "job_publisher": "Best Jobs",
+    "job_posted_at": null,
+    "job_posted_at_datetime_utc": "2026-12-18T08:00:00.000Z",
+    "job_city": "Cairo",
+    "job_country": "EG",
+    "job_description": "You check the quality of ceramic tiles in our factory in Tenth of Ramadan City. You measure size, colour and strength of the tiles and write daily quality reports.",
+    "job_apply_link": "https://jobs.example.com/js-7",
+    "job_google_link": null
+   },
+   {
+    "job_id": "js-8",
+    "job_title": "Software Tester",
+    "employer_name": "Old Harbor",
+    "job_publisher": "Best Jobs",
+    "job_posted_at": null,
+    "job_posted_at_datetime_utc": "2024-05-01T08:00:00.000Z",
+    "job_city": "Cairo",
+    "job_country": "EG",
+    "job_description": "We need a software tester with 1 year of experience in manual testing for our bank project in Alexandria.",
+    "job_apply_link": "https://jobs.example.com/js-8",
+    "job_google_link": null
+   },
+   {
+    "job_id": "js-9",
+    "job_title": "QA Tester",
+    "employer_name": "Remote World",
+    "job_publisher": "Best Jobs",
+    "job_posted_at": null,
+    "job_posted_at_datetime_utc": "2026-12-19T08:00:00.000Z",
+    "job_city": "Cairo",
+    "job_country": "US",
+    "job_description": "A remote job for a QA tester in the United States with 2 years of experience in testing web apps.",
+    "job_apply_link": "https://jobs.example.com/js-9",
+    "job_google_link": null
+   },
+   {
+    "job_id": "js-10",
+    "job_title": "Quality Assurance Engineer",
+    "employer_name": "Pyramid Apps",
+    "job_publisher": "Best Jobs",
+    "job_posted_at": null,
+    "job_posted_at_datetime_utc": "2026-08-15T08:00:00.000Z",
+    "job_city": "Cairo",
+    "job_country": "EG",
+    "job_description": "Pyramid Apps needs a quality assurance engineer with 2+ years of experience in testing mobile apps, API testing and Jira.",
+    "job_apply_link": "https://jobs.example.com/js-10",
+    "job_google_link": null
+   }
+  ],
+  "cursor": "next-page"
+ }
+}

@@ -1,0 +1,27 @@
+version: 1
+You write a study roadmap for one person who wants this job. Code has already chosen the skills, the depth and the order. You write only the topics.
+
+Job: $target_job. $meaning
+Level: $level
+Depth for every skill: $depth
+
+Skills to learn, the most requested first:
+$ticked
+
+What the person knows already:
+$known
+
+Other skills that the ads mention:
+$others
+
+Rules:
+1. Write exactly one item for every skill to learn. Copy its name exactly.
+2. Never teach what the person knows already: no item and no topic for it. You may use it. If Python is known, "Tests in Python" is a good topic and "Python basics" is a wrong one.
+3. "No level" means that the CV does not say how good the person is. It still counts as known.
+4. If the person knows only the basics of a skill, write only the topics that come after the basics.
+5. depends_on: the skills that the person must have before this one. Leave it empty if there are none.
+6. If something is needed first and the person does not know it, or knows only its basics, add one more item for it and name it in depends_on. Write the name of one exact skill: "Python", not "Programming basics". For example, Playwright needs a programming language. If several are possible, choose a known one, or else the one that the ads mention most often. Add only what is really necessary.
+7. topics: 4 to 8 topics for this depth, in the order of learning. Each topic has only a few words.
+8. skip_for_now: 2 to 4 topics of this skill that are not necessary for this depth.
+9. No links, no courses, no projects and no time plans.
+$mistakes

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#040915">
+<title>Uptick</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="night" aria-hidden="true"></canvas>
+<header id="bar" class="wrap"></header>
+<main id="main" tabindex="-1">
+  <div id="start" hidden></div>
+  <div id="inner" hidden>
+    <canvas id="light" aria-hidden="true"></canvas>
+    <nav id="orbit" class="wrap" aria-label="Report" hidden></nav>
+    <div id="view" class="wrap"></div>
+  </div>
+</main>
+<dialog id="drawer" aria-labelledby="drawer-title"></dialog>
+<div id="toast" role="status"></div>
+<noscript>Uptick needs JavaScript.</noscript>
+</body>
+</html>

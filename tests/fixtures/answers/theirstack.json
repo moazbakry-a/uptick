@@ -1,0 +1,52 @@
+{
+ "metadata": {
+  "total_results": 3
+ },
+ "data": [
+  {
+   "id": 9001,
+   "job_title": "Junior Software Tester",
+   "company": "Nile Cart",
+   "company_object": {
+    "name": "Nile Cart"
+   },
+   "description": "**About us**\n\nNile Cart is an online shop with two million customers in Egypt.\n\nWe are looking for a junior software tester for our web shop and our mobile apps.\n\nYou write test cases and run them before every release.\n\nYou report bugs in Jira and check the fixes with the developers.\n\nYou need 0-2 years of experience in software testing.\n\nYou know manual testing, regression testing and basic SQL.\n\nGood English is required.",
+   "date_posted": "2026-12-01",
+   "closed_at": null,
+   "url": "https://careers.example.com/9001",
+   "final_url": null,
+   "location": "Cairo",
+   "seniority": "mid_level"
+  },
+  {
+   "id": 9002,
+   "job_title": "Software Tester",
+   "company": "Green Valley Tech",
+   "company_object": {
+    "name": "Green Valley Tech"
+   },
+   "description": "Green Valley Tech is hiring a software tester. You need at least 2 years of experience with manual testing, Jira and SQL. Automation with Cypress is a plus.",
+   "date_posted": "2026-12-05",
+   "closed_at": "2026-12-22",
+   "url": "https://careers.example.com/9002",
+   "final_url": null,
+   "location": "Cairo",
+   "seniority": "mid_level"
+  },
+  {
+   "id": 9003,
+   "job_title": "QA Engineer",
+   "company": "Blue Falcon Games",
+   "company_object": {
+    "name": "Blue Falcon Games"
+   },
+   "description": "Blue Falcon Games makes mobile games. You need 3-5 years of experience in game testing and strong English.",
+   "date_posted": "2026-11-20",
+   "closed_at": null,
+   "url": "https://careers.example.com/9003",
+   "final_url": null,
+   "location": "Cairo",
+   "seniority": "mid_level"
+  }
+ ]
+}

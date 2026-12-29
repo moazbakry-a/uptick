@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Junior QA Engineer",
+    "text": "Blue Lamp makes a booking app for small hotels.\n\nRequirements:\n• At least 1 year of experience in software testing\n• Good knowledge of SQL\n• Experience with Jira\n• You can write clear test cases\n\nGood to have:\n• Postman\n• Basic knowledge of Python",
+    "years": 1,
+    "skills": {"SQL": true, "Jira": true, "Test cases": true, "Postman": false, "Python": false}
+  },
+  {
+    "title": "Software Tester (m/f/d)",
+    "text": "You test the web shop of Green Door before every release.\n\nWhat you bring:\n• 2+ years as a software tester\n• Strong experience with Selenium\n• API testing\n• Git is a plus\n\nExtra points:\n• Docker\n• Experience with Jenkins",
+    "years": 2,
+    "skills": {"Selenium": true, "API testing": true, "Git": false, "Docker": false, "Jenkins": false}
+  },
+  {
+    "title": "QA Analyst",
+    "text": "North Pier looks for a person who finds bugs before our users do.\n\nYou must have:\n• Manual testing\n• Regression testing\n• Excel\n\nBonus:\n• Cypress\n• Knowledge of JMeter",
+    "years": null,
+    "skills": {"Manual testing": true, "Regression testing": true, "Excel": true, "Cypress": false, "JMeter": false}
+  }
+]

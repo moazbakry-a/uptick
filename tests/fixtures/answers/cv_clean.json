@@ -1,0 +1,59 @@
+{
+  "document": "cv",
+  "language": "English",
+  "skills": [
+    {
+      "name": "Manual testing",
+      "type": "tool_or_skill",
+      "quote": "Testing: manual testing, test cases, regression testing, bug reports",
+      "level_words": "",
+      "years": null,
+      "proof": "Write and run test cases for the web shop and the Android app."
+    },
+    {
+      "name": "Jira",
+      "type": "tool_or_skill",
+      "quote": "Tools: Jira, Postman, MS Excel",
+      "level_words": "",
+      "years": null,
+      "proof": "Report bugs in Jira and check the fixes with the developers."
+    },
+    {
+      "name": "Postman",
+      "type": "tool_or_skill",
+      "quote": "Tools: Jira, Postman, MS Excel",
+      "level_words": "proficient",
+      "years": 2,
+      "proof": "Test REST APIs with Postman every day."
+    },
+    {
+      "name": "Python",
+      "type": "tool_or_skill",
+      "quote": "Basic Python and basic SQL",
+      "level_words": "Basic",
+      "years": null,
+      "proof": ""
+    },
+    {
+      "name": "Selenium",
+      "type": "tool_or_skill",
+      "quote": "Automated the web shop tests with Selenium.",
+      "level_words": "",
+      "years": null,
+      "proof": ""
+    },
+    {
+      "name": "English",
+      "type": "spoken_language",
+      "quote": "Arabic (native), English (B2)",
+      "level_words": "B2",
+      "years": null,
+      "proof": ""
+    }
+  ],
+  "jobs": [
+    {"name": "Junior QA Tester", "dates": "Jan 2025 - Present", "is_target_job": true},
+    {"name": "Customer Support Agent", "dates": "Jun 2023 - Dec 2024", "is_target_job": false}
+  ],
+  "degrees": [{"name": "Bachelor of Commerce", "dates": "Sep 2019 - Jun 2023"}]
+}
